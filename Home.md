@@ -1,0 +1,1 @@
+Welcome to the kill_connection_when_other_is_activated wiki!
